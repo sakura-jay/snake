@@ -1,6 +1,6 @@
 # 🐍 贪吃蛇 · NEON SNAKE
 
-一个现代化、带炫酷霓虹特效的贪吃蛇小游戏，纯静态网站，已经部署到 **GitHub Pages**上，网址：https://sakura-jay.github.io/snake/。
+一个现代化、带炫酷霓虹特效的贪吃蛇小游戏，纯静态网站，已经部署到 **GitHub Pages**上，网址：https://sakura-jay.github.io/snake/
 
 ## ✨ 功能
 
